@@ -1,44 +1,72 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:2E1065,55:7E22CE,100:DB2777&height=170&text=Harshita&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=Data%20Analyst%20%E2%80%A2%20Delhi%2C%20India&descSize=17&descAlignY=70" width="100%" alt="Harshita, Data Analyst, Delhi"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022C22,50:065F46,100:0D9488&height=220&section=header&text=Harshita&fontSize=72&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%7C%20SQL%20%C2%B7%20Python%20%C2%B7%20Power%20BI%20%C2%B7%20Excel&descSize=20&descAlignY=60" width="100%" alt="Harshita, Data Analyst"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&duration=2800&pause=900&color=C026D3&center=true&vCenter=true&width=520&height=40&lines=Power+BI+%C2%B7+SQL+%C2%B7+Excel+%C2%B7+Python;Clean+data%2C+clear+decisions" alt="Power BI, SQL, Excel, Python"/>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=28&color=10B981&center=true&vCenter=true&width=600&height=50&lines=Data+Analyst+%7C+SQL+%E2%80%A2+Power+BI" alt="Data Analyst | SQL, Power BI"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7E22CE?style=flat-square)](https://www.linkedin.com/in/harshita-ab0249258)
-[![Email](https://img.shields.io/badge/Email-DB2777?style=flat-square&logo=gmail&logoColor=white)](mailto:harshita2849@gmail.com)
-[![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-2E1065?style=flat-square&logo=githubpages&logoColor=white)](https://harshita-insights.github.io/Tata-Power-ev-deshboard/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0F766E?style=for-the-badge&labelColor=444444)](https://www.linkedin.com/in/harshita-ab0249258)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-134E4A?style=for-the-badge&labelColor=444444&logo=githubpages&logoColor=white)](https://harshita-insights.github.io/Tata-Power-ev-deshboard/)
+[![Email](https://img.shields.io/badge/EMAIL-SAY%20HELLO-059669?style=for-the-badge&labelColor=444444&logo=gmail&logoColor=white)](mailto:harshita2849@gmail.com)
 
 </div>
 
-### 💫 About Me
+---
 
-I'm a data analyst in **Delhi** who enjoys finding what is hidden or wrong in data and explaining it simply.
+## 👋 About Me
 
-- 📊 **Dashboards** in Power BI (DAX, data modeling) and Excel
-- 🧹 **SQL** for cleaning, segmentation and inventory analysis
-- 🐍 **Python** (pandas, NumPy) for data handling
-- 🎯 **Open to:** Data Analyst · Junior Data Analyst · BI Analyst · MIS Executive
+I use SQL, Python, Power BI and Excel to turn raw data into dashboards that answer business questions. I'm based in Delhi, and I like checking data carefully before trusting what it says.
 
-### 📌 Featured Projects
+- 📊 I build **dashboards and data models** in Power BI and Excel (Star Schema, DAX)
+- 🗄️ I write **SQL and Python (pandas)** for cleaning and analysis
+- 🔍 I turn findings into **clear business recommendations**
+- 🎯 **Looking for:** Data Analyst · Junior Data Analyst · BI Analyst · MIS Executive roles
 
-- **[Airbnb Performance](https://github.com/harshita-insights/Global-Airbnb-Performance-Dashboard)** | Power BI · DAX<br>279,712 listings across 10 cities: supply, pricing, ratings and host trust.
-- **[Retail Analytics](https://github.com/harshita-insights/Retail-Analytic-SQL)** | SQL · Data cleaning<br>Found a price-entry error worth about $507,000, then studied customers and stock risk.
-- **[Tata Power EV](https://github.com/harshita-insights/Tata-Power-ev-deshboard)** | Excel · ROI analysis<br>114,000 charging sessions in Bengaluru: demand, usage and expansion. [Live demo](https://harshita-insights.github.io/Tata-Power-ev-deshboard/)
+---
 
-**Also built:** [Banking Account Management System](https://github.com/harshita-insights/Banking-Account-Management-System) (Python learning project)
+## Featured Projects
 
-### 🧰 Toolbox
+- **[Global Airbnb Performance Dashboard](https://github.com/harshita-insights/Global-Airbnb-Performance-Dashboard)** | Power BI · DAX · Star schema<br>Analyzed 279,712 listings and 5.37M reviews across 10 cities to study supply growth, pricing, ratings and host trust. Found that Paris, New York and Sydney hold about half of all listings.
+- **[Retail Analytics SQL](https://github.com/harshita-insights/Retail-Analytic-SQL)** | SQL · Data cleaning · Inventory analysis<br>Used SQL to catch a pricing error that inflated raw sales by about $507,000, then analyzed 5,000 clean transactions. Segmented customers and flagged 14 products at risk of running out of stock.
+- **[Tata Power EV Dashboard](https://github.com/harshita-insights/Tata-Power-ev-deshboard)** | Excel · KPI design · ROI analysis<br>Studied 114,000 charging sessions across 65 Bengaluru stations to understand demand, station usage and customer behaviour. Compared ROI and payback to guide where to expand next.
 
-| Area | Tools |
-|---|---|
-| **Visualize** | ![Power BI](https://img.shields.io/badge/Power%20BI-7E22CE?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-9333EA?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-A21CAF?style=flat-square) |
-| **Analyze** | ![SQL](https://img.shields.io/badge/SQL-BE185D?style=flat-square) ![Python](https://img.shields.io/badge/Python-DB2777?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-E11D48?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-C026D3?style=flat-square&logo=numpy&logoColor=white) |
-| **Workflow** | ![Git](https://img.shields.io/badge/Git-4C1D95?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-2E1065?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-5B21B6?style=flat-square) |
+---
+
+## 📈 Data Analytics Highlights
+
+- ✅ **Data Modeling:** star schema with 32 DAX measures for the Airbnb dashboard
+- ✅ **Data Quality:** removed duplicates and corrected a 100x price-entry error in retail sales
+- ✅ **Business Analysis:** customer segmentation, inventory risk and ROI comparison
+- ✅ **Python Project:** [Banking Account Management System](https://github.com/harshita-insights/Banking-Account-Management-System) with error handling and NumPy summaries
+
+**Core Skills:** Data Cleaning · EDA · Data Visualization · Data Modeling · KPI Design · Business Analysis
+
+---
+
+## 🛠️ Languages and Tools
 
 <div align="center">
 
-**Let's connect:** open to data roles and project collaborations.
+**Data & Analytics**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2E1065,55:7E22CE,100:DB2777&height=4" width="100%" alt=""/>
+<img src="https://skillicons.dev/icons?i=python,mysql" height="56" alt="Python, MySQL"/> <img src="https://img.icons8.com/color/96/power-bi.png" height="56" alt="Power BI"/> <img src="https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" height="56" alt="Excel"/>
+
+**Dev Workflow**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" height="56" alt="Git, GitHub, VS Code"/>
+
+**Libraries**
+
+![pandas](https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-0F766E?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/POWER%20QUERY-047857?style=for-the-badge)
+
+---
+
+### 📬 Let's connect
+
+I'm open to **Data Analyst, BI Analyst and MIS Executive** roles. If you're hiring or want to collaborate on a data project, reach out on [LinkedIn](https://www.linkedin.com/in/harshita-ab0249258).
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022C22,50:065F46,100:0D9488&height=120&section=footer" width="100%" alt=""/>
 
 </div>
