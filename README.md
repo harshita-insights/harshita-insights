@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=28&color=10B981&center=true&vCenter=true&width=600&height=50&lines=Data+Analyst+%7C+SQL+%E2%80%A2+Power+BI" alt="Data Analyst | SQL, Power BI"/>
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0F766E?style=for-the-badge&labelColor=444444)](https://www.linkedin.com/in/harshita-ab0249258)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-134E4A?style=for-the-badge&labelColor=444444&logo=githubpages&logoColor=white)](https://harshita-insights.github.io/Tata-Power-ev-deshboard/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-134E4A?style=for-the-badge&labelColor=444444&logo=githubpages&logoColor=white)](https://harshita-insights.github.io/)
 [![Email](https://img.shields.io/badge/EMAIL-SAY%20HELLO-059669?style=for-the-badge&labelColor=444444&logo=gmail&logoColor=white)](mailto:harshita2849@gmail.com)
 
 </div>
@@ -28,6 +28,17 @@ I use SQL, Python, Power BI and Excel to turn raw data into dashboards that answ
 - **[Global Airbnb Performance Dashboard](https://github.com/harshita-insights/Global-Airbnb-Performance-Dashboard)** | Power BI · DAX · Star schema<br>Analyzed 279,712 listings and 5.37M reviews across 10 cities to study supply growth, pricing, ratings and host trust. Found that Paris, New York and Sydney hold about half of all listings.
 - **[Retail Analytics SQL](https://github.com/harshita-insights/Retail-Analytic-SQL)** | SQL · Data cleaning · Inventory analysis<br>Used SQL to catch a pricing error that inflated raw sales by about $507,000, then analyzed 5,000 clean transactions. Segmented customers and flagged 14 products at risk of running out of stock.
 - **[Tata Power EV Dashboard](https://github.com/harshita-insights/Tata-Power-ev-deshboard)** | Excel · KPI design · ROI analysis<br>Studied 114,000 charging sessions across 65 Bengaluru stations to understand demand, station usage and customer behaviour. Compared ROI and payback to guide where to expand next.
+
+---
+
+## 🎓 Certificates
+
+All from Coding Ninjas.
+
+- [Advanced Certification in Data Analytics with Generative AI](certificates/data-analytics-generative-ai.pdf) · December 2026
+- [SQL for Data Analysis](certificates/sql-for-data-analysis.pdf) · December 2026
+- [Data Visualization with Power BI](certificates/power-bi-data-visualization.pdf) · October 2026
+- [Introduction to Analytics & Excel](certificates/analytics-and-excel.pdf) · October 2026
 
 ---
 
