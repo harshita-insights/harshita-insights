@@ -35,6 +35,7 @@ I use SQL, Python, Power BI and Excel to turn raw data into dashboards that answ
 
 All from Coding Ninjas.
 
+- [Programming in Python](certificates/python-programming.pdf) · December 2026
 - [Advanced Certification in Data Analytics with Generative AI](certificates/data-analytics-generative-ai.pdf) · December 2026
 - [SQL for Data Analysis](certificates/sql-for-data-analysis.pdf) · December 2026
 - [Data Visualization with Power BI](certificates/power-bi-data-visualization.pdf) · October 2026
